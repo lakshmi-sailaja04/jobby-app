@@ -1,0 +1,53 @@
+.nav-header {
+  background-color: #272727;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  height: 50px;
+}
+.website-logo {
+  height: 30px;
+  cursor: pointer;
+  padding-left:30px ;
+}
+.home-jons-container {
+  display: flex;
+  list-style-type: none;
+
+  gap: 20px;
+  align-items: center;
+}
+
+ .items {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;       
+  cursor: pointer;
+  border-radius: 5px;      
+  transition: color 0.3s, background-color 0.3s;
+}
+.items:hover{
+    color: white;
+    font-weight: bold;
+    background-color:#6366f1;
+ 
+}
+.logout-btn {
+  background-color: #6366f1;
+  color: white;
+  width: 80px;
+  margin-right: 20px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+  .nav-header {
+    flex-direction: row;
+    gap: 10px;
+  }
+  .home-jons-container {
+    gap: 10px;
+  }
+}

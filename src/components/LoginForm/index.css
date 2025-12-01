@@ -1,0 +1,62 @@
+.bg {
+  background-color: black;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #272727;
+  height: 300px;
+  width: 300px;
+  border-radius: 4px;
+}
+.labels {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  font-size: 14px;
+}
+.jobby-logo-container {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  height: 90px;
+}
+.logo {
+  height: 40px;
+}
+.form-details-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.input-field {
+  height: 30px;
+  margin-top: 7px;
+  margin-bottom: 7px;
+  border-radius: 4px;
+  outline: none;
+  padding: 5px;
+  font-size: 13px;
+  background: none;
+  border: 1px solid #64748b;
+  color: white;
+}
+.btn {
+  background-color: #4f46e5;
+  color: white;
+  height: 25px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+.err-msg {
+  color: #ff0b37;
+  font-size: 13px;
+}

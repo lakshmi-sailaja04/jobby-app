@@ -1,0 +1,207 @@
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+.jobs-bg {
+  background-color: black;
+  min-height: 100vh;
+  display: flex;
+}
+
+.left-panel {
+  padding-left: 50px;
+  padding-top: 20px;
+  width: 25%;
+  color: white;
+}
+.profile-container {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 80%;
+  min-height: 170px;
+  padding: 10px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.profile-image {
+  height: 42px;
+  width: 42px;
+}
+.profile-name {
+  font-size: 20px;
+  color: #6366f1;
+}
+.profile-bio {
+  font-size: 13px;
+  color: black;
+}
+.right-panel {
+  width: 75%;
+  padding: 18px;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+h1,
+p {
+  color: white;
+}
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  height: auto;
+  text-align: center;
+  margin-top: 10px;
+}
+.profile-container-failure {
+  background-image: none;
+  background-color: black;
+  width: 80%;
+  min-height: 170px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+.failure-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  height: auto;
+  text-align: center;
+  margin-top: 10px;
+}
+.oops-error {
+  color: white;
+  font-size: 20px;
+}
+.profile-error-desc {
+  font-size: 15px;
+}
+.retry-btn {
+  background-color: #6366f1;
+  height: 30px;
+  width: 100px;
+  margin-top: 10px;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.profile-failure-img {
+  height: 200px;
+}
+.profile-container-failure {
+  background-image: none;
+  background-color: black;
+  width: 80%;
+  min-height: 170px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+/* MOBILE */
+@media screen and (max-width: 768px) {
+  .jobs-bg {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .left-panel {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .right-panel {
+    width: 100%;
+    padding: 10px;
+  }
+  .no-jobs-image {
+  width: 300px; 
+  margin-top: 30px;
+
+  }
+  .profile-container{
+    width: 70%;
+  }
+}
+
+/* TABLET*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .jobs-bg {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    width: 100%;
+    padding-left: 10px;
+  }
+
+  .right-panel {
+    width: 100%;
+    padding-left: 10px;
+  }
+  .profile-container{
+    width: 50%;
+  }
+}
+
+/* LARGE */
+@media screen and (min-width: 1024px) and (max-width: 1400px) {
+  .jobs-bg {
+    flex-direction: row;
+  }
+
+  .left-panel {
+    width: 25%;
+  }
+
+  .right-panel {
+    width: 75%;
+  }
+  .no-jobs-image {
+  width: 400px; 
+   margin-top: 20px;
+   align-self: center;
+}
+.profile-container{
+    width: 80%;
+  }
+}
+
+/* EXTRA LARGE */
+@media screen and (min-width: 1400px) {
+  .jobs-bg {
+    flex-direction: row;
+  }
+
+  .left-panel {
+    width: 25%;
+  }
+
+  .right-panel {
+    width: 75%;
+  }
+  .no-jobs-image {
+    margin-top: 20px;
+  width: 500px;   
+  }
+  .profile-container{
+    width: 80%;
+  }
+}

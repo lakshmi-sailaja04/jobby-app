@@ -1,0 +1,31 @@
+
+.jobs-list {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr; 
+  align-items: stretch; 
+}
+
+/* MEDIUM */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .jobs-list {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+/* LARGE SCREENS  */
+@media screen and (min-width: 1024px) and (max-width: 1400px) {
+  .jobs-list {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+/*  EXTRA LARGE */
+@media screen and (min-width: 1400px) {
+  .jobs-list {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+}

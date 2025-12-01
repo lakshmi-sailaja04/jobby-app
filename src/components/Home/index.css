@@ -1,0 +1,108 @@
+
+ * {
+  margin: 0;
+  padding: 0;
+}
+ .home-bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  width: 100vw;
+  height: calc(100vh - 50px);
+}
+
+
+.find-job-container {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  height: 300px;
+  width: 390px;
+  padding: 20px;
+  top: 120px;
+  left: 80px;
+  position: absolute;
+  gap: 20px;
+  flex-shrink: 0;
+}
+.heading {
+  font-size: 32px;
+}
+
+.desc {
+  font-size: 15px;
+}
+.find-jobs {
+  height: 30px;
+  width: 100px;
+  color: white;
+  background-color: #6366f1;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+   margin-top: 10px; 
+   min-width: 100px;  
+  min-height: 30px;
+}
+/* Mobile: below 768px */
+@media screen and (max-width: 768px) {
+  .home-bg {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
+
+  .find-job-container {
+    left: 10px;
+    top: 80px;
+    width: 90%;
+  }
+}
+/* Medium screens: 768px - 1024px */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .find-job-container {
+    left: 50px;
+    top: 80px;
+    width: 350px;
+  }
+  
+}
+
+/* Large screens: 1024px - 1440px */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  .find-job-container {
+    left: 100px;
+    top: 120px;
+    width: 400px;
+  }
+  .heading {
+  font-size: 37px;
+}
+
+.desc {
+  font-size: 20px;
+}
+ 
+}
+
+/* Extra-large screens: above 1440px */
+@media screen and (min-width: 1440px) {
+  .find-job-container {
+    left: 150px;
+    top: 150px;
+    width: 450px;
+  }
+  .heading {
+  font-size: 42px;
+}
+ 
+.desc {
+  font-size: 25px;
+}
+}
+
