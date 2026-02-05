@@ -32,6 +32,11 @@
     background-color:#6366f1;
  
 }
+.items:active {
+  color: white;
+  font-weight: bold;
+  background-color: #6366f1;
+}
 .logout-btn {
   background-color: #6366f1;
   color: white;
@@ -41,13 +46,70 @@
   outline: none;
   border: none;
   cursor: pointer;
+  flex-shrink: 0;
 }
-@media screen and (max-width: 768px) {
+
+/* ---------- EXTRA SMALL DEVICES ---------- */
+@media screen and (max-width: 382px) {
+  .nav-header {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding-bottom: 8px;        /* bottom space */
+  }
+
+  .website-logo {
+    padding-left: 0;
+    margin-bottom: 6px;
+  }
+
+  .home-jons-container {
+
+    width: auto;               /* prevents full-width stretch */
+    flex-direction: row;
+    justify-content: center;   /* brings Home & Jobs closer */
+    gap: 12px;                 /* controlled spacing */
+    align-items: center;
+    margin-bottom: 6px;        /* space below menu */
+  }
+
+  .logout-btn {
+    margin-right: 0;
+    height: auto;
+    padding: 6px 0;
+    line-height: normal;
+    flex-shrink: 0;
+  }
+ 
+}
+
+
+
+/* ---------- SMALL + MEDIUM DEVICES ---------- */
+@media screen and (min-width: 481px) and (max-width: 768px) {
   .nav-header {
     flex-direction: row;
-    gap: 10px;
+    align-items: center;
   }
+
+  .website-logo {
+    padding-left: 20px;
+  }
+
   .home-jons-container {
-    gap: 10px;
+    flex: 1;
+    justify-content: center;
   }
+
+  .logout-btn {
+    margin-right: 20px;
+    flex-shrink: 0;
+    height: 32px;
+    line-height: normal;
+  }
+  
 }
+
+
+
+

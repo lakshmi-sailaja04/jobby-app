@@ -48,7 +48,6 @@
    min-width: 100px;  
   min-height: 30px;
 }
-/* Mobile: below 768px */
 @media screen and (max-width: 768px) {
   .home-bg {
     background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
@@ -63,7 +62,6 @@
     width: 90%;
   }
 }
-/* Medium screens: 768px - 1024px */
 @media screen and (min-width: 768px) and (max-width: 1024px) {
   .find-job-container {
     left: 50px;
@@ -73,7 +71,6 @@
   
 }
 
-/* Large screens: 1024px - 1440px */
 @media screen and (min-width: 1024px) and (max-width: 1440px) {
   .find-job-container {
     left: 100px;
@@ -90,7 +87,6 @@
  
 }
 
-/* Extra-large screens: above 1440px */
 @media screen and (min-width: 1440px) {
   .find-job-container {
     left: 150px;
